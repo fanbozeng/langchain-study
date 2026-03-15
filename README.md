@@ -18,6 +18,7 @@
 | 05 | LangGraph 入门：StateGraph、节点、边、检查点 | 6-8h | 一个可恢复的多步骤工作流 |
 | 06 | LangGraph 高级：人类介入、子图、并发与容错 | 8-10h | 一个可扩展的 Agent 工作流（含 HITL） |
 | 07 | 综合实战：可部署的 RAG + Agent 产品化 | 10-14h | API 服务 + 监控/日志 + Docker 一键启动 |
+| 08 | 多框架原理贯通：Spring AI / LangChain4j / LangChain / LangGraph | 6-10h | 能跨语言迁移同一套设计模式 |
 
 ## 如何开始
 
@@ -43,4 +44,4 @@
 - [05-LangGraph-Intro](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/05-LangGraph-Intro/README.md)
 - [06-LangGraph-Advanced](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/06-LangGraph-Advanced/README.md)
 - [07-Capstone](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/07-Capstone/README.md)
-
+- [08-Frameworks-Tutorial](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/08-Frameworks-Tutorial/README.md)
