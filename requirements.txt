@@ -1,0 +1,12 @@
+langchain>=0.2
+langchain-core>=0.2
+langchain-community>=0.2
+langchain-text-splitters>=0.2
+langgraph>=0.2
+pydantic>=2
+python-dotenv>=1
+typing-extensions>=4
+jupyter>=1
+ipykernel>=6
+fastapi>=0.110
+uvicorn[standard]>=0.27
