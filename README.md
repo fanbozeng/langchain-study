@@ -19,6 +19,10 @@
 | 06 | LangGraph 高级：人类介入、子图、并发与容错 | 8-10h | 一个可扩展的 Agent 工作流（含 HITL） |
 | 07 | 综合实战：可部署的 RAG + Agent 产品化 | 10-14h | API 服务 + 监控/日志 + Docker 一键启动 |
 | 08 | 多框架原理贯通：Spring AI / LangChain4j / LangChain / LangGraph | 6-10h | 能跨语言迁移同一套设计模式 |
+| 09 | MCP：标准化工具与上下文接入 | 4-6h | 实现最小 MCP（list/call）并跑通 |
+| 10 | Function Calling：结构化意图与安全执行 | 4-6h | 实现 function-calling 执行器（含校验/错误） |
+| 11 | Agent：循环决策系统的工程化 | 6-8h | 实现可控 Agent loop（含审计与上限） |
+| 12 | Skills：可复用能力包与路由 | 4-6h | 构建 skill registry + 任务路由与回退 |
 
 ## 如何开始
 
@@ -45,3 +49,7 @@
 - [06-LangGraph-Advanced](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/06-LangGraph-Advanced/README.md)
 - [07-Capstone](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/07-Capstone/README.md)
 - [08-Frameworks-Tutorial](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/08-Frameworks-Tutorial/README.md)
+- [09-MCP](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/09-MCP/README.md)
+- [10-Function-Calling](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/10-Function-Calling/README.md)
+- [11-Agents](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/11-Agents/README.md)
+- [12-Skills](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/12-Skills/README.md)

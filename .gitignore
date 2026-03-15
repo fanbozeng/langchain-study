@@ -9,3 +9,11 @@ __pycache__/
 .env
 dist/
 build/
+.gradle/
+.gradle-bootstrap/
+**/.gradle/
+**/.gradle-bootstrap/
+**/build/
+**/.classpath
+**/.project
+**/.settings/

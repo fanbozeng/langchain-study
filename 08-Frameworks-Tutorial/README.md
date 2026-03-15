@@ -337,9 +337,27 @@ source .venv/bin/activate
 python 08-Frameworks-Tutorial/tests_smoke.py
 ```
 
+## 7.1 Java 可运行工程模板（Spring AI / LangChain4j）
+
+位置： [08-Frameworks-Tutorial/java](file:///Users/caobenhui/Documents/trae_projects/langchainorgraph-learn/08-Frameworks-Tutorial/java)
+
+本模板特点：
+
+- 自带 Gradle 一键启动脚本（无需预装 gradle/maven）
+- 默认使用 Fake 模型，无需任何 API Key 也能跑通 `run` 和 `test`
+- 你只要把 Fake 模型替换成真实模型 Bean/实现，即可接入 OpenAI/本地模型等
+
+运行命令：
+
+```bash
+cd 08-Frameworks-Tutorial/java
+bash gradle-bootstrap.sh test
+bash gradle-bootstrap.sh :spring-ai-demo:run
+bash gradle-bootstrap.sh :langchain4j-demo:run
+```
+
 ## 8. 本章作业（建议）
 
 1) 用 LangChain 把 03 模块的 RAG 改造成“结构化引用输出”（JSON）  
 2) 用 LangGraph 把 04 模块的 Agent while 循环改成 StateGraph（含失败分支与重试）  
 3) 把同一套 tool schema 写成 Java DTO，并在 LangChain4j/Spring AI 中复用
-
